@@ -1,7 +1,6 @@
 # Content delivery network over dat
 
-Moved to https://github.com/kewitz/dat-cdn/wiki/about
-<https://cryptpad.facil.services/code/#/1/edit/xxwE9xM6840SIbC6yR4XsA/mCJrdS2czXXNwggHkL5fQ+4O/>
+Moved from <https://cryptpad.facil.services/code/#/1/edit/xxwE9xM6840SIbC6yR4XsA/mCJrdS2czXXNwggHkL5fQ+4O/>
 
 Idea triggered by <https://twitter.com/leokewitz/status/938148036160770048>
 
