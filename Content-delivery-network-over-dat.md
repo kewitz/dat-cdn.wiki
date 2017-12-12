@@ -84,12 +84,12 @@ Disavantages:
 - Bigger load to handle more dats (cpu, network)
 
 ## IRC conversations
-* <kewitz> OK, my idea is this: Intercept file requests in a special dat-node application
-* <kewitz> if we don't have the file, we download and update the cdn-dat
-* <millette> how do you intercept over p2p exactly?
-* <kewitz> this means that the P2P network will have dynamic nodes that can fetch files from the internet and the rest of users are going to act as a cache.
-* <kewitz> that's what I'll need to crack...
-* <millette> I don't think it's possible like that.
-* <millette> I think we need an http(s) service to request new assets (something that could be self-hosted too)
-* <millette> and publish a directory (thru a dat) of asset mapping to dats (or dat urls)
-* <kewitz> This is not possible since the file validation is done by the peer itself, the peer only request blocks and not files.
+* kewitz> OK, my idea is this: Intercept file requests in a special dat-node application
+* kewitz> if we don't have the file, we download and update the cdn-dat
+* millette> how do you intercept over p2p exactly?
+* kewitz> this means that the P2P network will have dynamic nodes that can fetch files from the internet and the rest of users are going to act as a cache.
+* kewitz> that's what I'll need to crack...
+* millette> I don't think it's possible like that.
+* millette> I think we need an http(s) service to request new assets (something that could be self-hosted too)
+* millette> and publish a directory (thru a dat) of asset mapping to dats (or dat urls)
+* kewitz> This is not possible since the file validation is done by the peer itself, the peer only request blocks and not files.
